@@ -32,11 +32,11 @@
 <script>
 'use strict';
 // ===== WSMS settings: edit these 5 lines =====
-const SUPABASE_URL='PASTE_YOUR_NEW_PROJECT_URL';
-const SUPABASE_KEY='PASTE_YOUR_NEW_PROJECT_PUBLIC_KEY';
-const WSMS_SUPPORT_WHATSAPP='';   // your WhatsApp number with country code, e.g. 258841234567
-const WSMS_EMOLA_NUMBER='';       // your e-Mola number customers pay to
-const WSMS_PRICE_TEXT='';         // e.g. 'MZN 500 per month per shop'
+const SUPABASE_URL='http://localhost:3000';
+const SUPABASE_KEY='sb_publishable_wtjhoIZQOD5msiaWVEDeYQ__13VFOhH';
+const WSMS_SUPPORT_WHATSAPP='+258879155033';   // your WhatsApp number with country code, e.g. 258841234567
+const WSMS_EMOLA_NUMBER='879155033';       // your e-Mola number customers pay to
+const WSMS_PRICE_TEXT='MZN 500 per month per shop';         // e.g. 'MZN 500 per month per shop'
 // ===== end of settings =====
 const RECOVERY_LINK=/type=recovery/.test(location.hash)||/[?&]type=recovery/.test(location.search);
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true}});
