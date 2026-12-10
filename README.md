@@ -1,0 +1,2 @@
+# WSMS
+Worldstock management service
