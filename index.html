@@ -46,7 +46,7 @@ const SUPABASE_KEY='sb_publishable_wtjhoIZQOD5msiaWVEDeYQ__13VFOhH';
 const WSMS_SUPPORT_WHATSAPP='258879155033';   // your WhatsApp number with country code, e.g. 258841234567
 const WSMS_EMOLA_NUMBER='87 915 5033';       // your e-Mola number customers pay to
 const WSMS_PRICE=200;                        // price per shop per month, in MZN
-const WSMS_DISCOUNTS={3:5,6:10,12:15};       // % discount for paying this many months ahead (edit or remove)
+const WSMS_DISCOUNTS={3:3,6:6,12:12};       // % discount for paying this many months ahead (edit or remove)
 const WSMS_PRICE_TEXT='MZN '+WSMS_PRICE+' per month per shop';
 // ===== end of settings =====
 function planPrice(months,shops){const d=Number(WSMS_DISCOUNTS[months]||0);return Math.round(WSMS_PRICE*Math.max(1,shops||1)*months*(100-d)/100)}
